@@ -1,0 +1,33 @@
+{
+  "center": {
+    "name": "Example Lab",
+    "cost_center": "CC0000000",
+    "administrator": "Jane Researcher",
+    "fiscal_year": 2027,
+    "location": "Some Building, Campus"
+  },
+  "expenses": {
+    "salary_wages": 0,
+    "fringe": 0,
+    "materials_supplies": 6500,
+    "rental_service_contracts": 21633,
+    "equipment_capital": 0,
+    "allocations": 0,
+    "other": [
+      {"label": "SC: cloud computing", "amount": 0}
+    ]
+  },
+  "other_income_subsidy": 0,
+  "prior_year_surplus_deficit": null,
+  "rate_lines": [
+    {"description": "Equipment rental - high-value (blended)", "unit": "day", "internal_rate": 600, "internal_qty": 15},
+    {"description": "Equipment rental - mid-tier (blended)", "unit": "day", "internal_rate": 200, "internal_qty": 15},
+    {"description": "Equipment rental - low-tier (blended)", "unit": "day", "internal_rate": 30, "internal_qty": 30},
+    {"description": "Equipment rental setup fees", "unit": "rental event", "internal_rate": 75, "internal_qty": 15},
+    {"description": "Analysis job (setup + hours + compute)", "unit": "job", "internal_rate": 1725, "internal_qty": 4},
+    {"description": "Technical / analysis services", "unit": "hour", "internal_rate": 100, "internal_qty": 22, "external_rate": 160, "external_qty": 0},
+    {"description": "Software checkout", "unit": "week", "internal_rate": 50, "internal_qty": 4}
+  ],
+  "claim_depreciation": false,
+  "assets": []
+}
